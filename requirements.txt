@@ -1,0 +1,22 @@
+# Core framework
+streamlit>=1.37.0
+
+# Data handling
+pandas>=2.1.0
+numpy>=1.26.0
+duckdb>=1.0.0
+pyarrow>=15.0.0
+openpyxl>=3.1.2
+
+# Visualization
+plotly>=5.22.0
+
+# LLM / Gemini
+google-generativeai>=0.7.0
+
+# Optional: type hints, validation
+typing-extensions>=4.8.0
+
+# (If you plan to use local CSV caching)
+cachetools>=5.3.0
+python-dotenv>=1.0.0
